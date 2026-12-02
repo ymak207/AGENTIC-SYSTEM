@@ -1,7 +1,7 @@
 import json
 import re
 
-from llm.ollama_llm import OllamaLLM
+from llm.factory import get_llm
 
 PLANNER_PROMPT = """
 You are an Enterprise AI Planning Agent.
@@ -173,7 +173,7 @@ class PlannerAgent:
 
     def __init__(self):
 
-        self.llm = OllamaLLM()
+        self.llm = get_llm()
 
         self.allowed_capabilities = [
             "knowledge",

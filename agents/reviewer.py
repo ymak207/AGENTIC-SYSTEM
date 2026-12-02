@@ -1,4 +1,4 @@
-from llm.ollama_llm import OllamaLLM
+from llm.factory import get_llm
 import re
 
 
@@ -6,7 +6,7 @@ class ReviewerAgent:
 
     def __init__(self):
 
-        self.llm = OllamaLLM()
+        self.llm = get_llm()
 
     def _count_numbered_points(
         self,

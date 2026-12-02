@@ -35,3 +35,6 @@ ruff==0.8.4
 # Optional integrations
 # Add provider-specific dependencies when implemented.
 # ============================================================
+# Hosted Gemini provider
+
+google-genai==3.6.1

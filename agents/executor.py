@@ -1,4 +1,4 @@
-from llm.ollama_llm import OllamaLLM
+from llm.factory import get_llm
 
 from capabilities.knowledge.knowledge_executor import KnowledgeExecutor
 from capabilities.compute.compute_executor import ComputeExecutor
@@ -8,7 +8,7 @@ class ExecutorAgent:
 
     def __init__(self):
 
-        self.llm = OllamaLLM()
+        self.llm = get_llm()
     
         self.executors = {
     
