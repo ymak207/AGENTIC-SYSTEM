@@ -1,3 +1,37 @@
-requests
-python-dotenv
-tqdm
+
+# ============================================================
+# NEXUS AI — Application Dependencies
+# Python 3.11
+# ============================================================
+
+# Streamlit application and HTTP/configuration
+streamlit==1.58.0
+requests==2.32.5
+python-dotenv==1.2.1
+
+# Retrieval, embeddings, and document processing
+numpy==2.4.6
+sentence-transformers==5.6.0
+pypdf==6.14.2
+python-docx==1.1.2
+
+# Data analysis and spreadsheet support
+pandas==3.0.3
+openpyxl==3.1.5
+
+# Web research
+ddgs==9.14.4
+
+# ============================================================
+# Development and Testing
+# ============================================================
+
+pytest==8.3.4
+pytest-cov==6.0.0
+pytest-xdist==3.6.1
+ruff==0.8.4
+
+# ============================================================
+# Optional integrations
+# Add provider-specific dependencies when implemented.
+# ============================================================
